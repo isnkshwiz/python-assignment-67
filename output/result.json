@@ -1,0 +1,55 @@
+{
+    "total_students": 10000,
+    "top_10": [
+        {
+            "student_id": "S00001",
+            "country": "Germany",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00002",
+            "country": "USA",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00003",
+            "country": "Canada",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00004",
+            "country": "Australia",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00005",
+            "country": "Australia",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00007",
+            "country": "Netherlands",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00008",
+            "country": "Netherlands",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00009",
+            "country": "Japan",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00011",
+            "country": "Brazil",
+            "final_exam_score": 100.0
+        },
+        {
+            "student_id": "S00013",
+            "country": "France",
+            "final_exam_score": 100.0
+        }
+    ]
+}
